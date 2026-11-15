@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I'm currently diving into the world of computer sc
 
 ## 🛠️ Tech Stack & Tools
 
-* **Languages:** C++, Python *(learning)*
+* **Languages:** C++ *(learning)*
 * **Tools & Platforms:** Git, GitHub, VS Code
 * **Core Focus:** Problem solving, algorithm logic, and data structuring
 

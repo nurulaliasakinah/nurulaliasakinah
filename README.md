@@ -25,6 +25,8 @@ Welcome to my GitHub profile! I'm currently diving into the world of computer sc
 
 ---
 
-## 🌐 Connect with Me
-- Email: nurulaliasakinah@graduate.utm.my
-- LinkedIn: https://www.linkedin.com/in/nurul-alia-sakinah-mohd-ajis-52a906446?utm_source=share_via&utm_content=profile&utm_medium=member_io
+### 📬 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](PAUTAN_LINKEDIN_AWAK)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL_AWAK)
+[![E-Portfolio](https://img.shields.io/badge/E--Portfolio-Visit%20Site-6B8272?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nurulaliasakinah.github.io)

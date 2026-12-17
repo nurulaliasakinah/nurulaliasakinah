@@ -10,8 +10,8 @@ Welcome to my GitHub profile! I'm currently diving into the world of computer sc
 ## 🚀 About Me
 
 * 🎓 **Studying:** Data Engineering at Universiti Teknologi Malaysia (UTM)
-* 🌱 **Currently learning:** Programming fundamentals, data structures, and database concept
-* 💡 **Interested in:** Data pipelines, analytics, and software engineering
+* 🌱 **Currently learning:** Fundamental Programming Concept, data structures, Git/GitHub and database concept
+* 💡 **Interested in:** Data pipelines, analytics, and data engineering
 * 🎯 **My goal:** To build a strong technical foundation and create solutions that make working with data seamless
 * ✨ **Always open to:** Collaborating on projects and learning new technologies
 
